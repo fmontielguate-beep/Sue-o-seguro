@@ -1,3 +1,4 @@
+
 // Fix: Import React to make the JSX namespace available in this file.
 import React from 'react';
 
@@ -10,7 +11,14 @@ export interface Question {
 
 export interface ModuleData {
   title: string;
-  content: JSX.Element;
+  // Fix: Changed type from JSX.Element to React.ReactNode to resolve "Cannot find namespace 'JSX'" error.
+  content: React.ReactNode;
   summary: string;
   quiz: Question[];
+}
+
+export interface User {
+  firstName: string;
+  lastName: string;
+  professionalId: string;
 }

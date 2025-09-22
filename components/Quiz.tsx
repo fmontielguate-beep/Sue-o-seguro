@@ -4,7 +4,7 @@ import { Question } from '../types';
 
 interface QuizProps {
   questions: Question[];
-  onQuizComplete: () => void;
+  onQuizComplete: (score: number) => void;
   isLastModule: boolean;
 }
 
@@ -98,7 +98,7 @@ const Quiz: React.FC<QuizProps> = ({ questions, onQuizComplete, isLastModule }) 
             <p className="text-3xl font-bold text-teal-600 my-2">{score} / {questions.length}</p>
             <p className="text-gray-700 mb-4">{score === questions.length ? "¡Excelente! Todas tus respuestas son correctas." : "¡Buen trabajo! Sigue aprendiendo."}</p>
             <button
-                onClick={onQuizComplete}
+                onClick={() => onQuizComplete(score)}
                 className="bg-teal-500 text-white font-bold py-3 px-8 rounded-full hover:bg-teal-600 focus:outline-none focus:ring-4 focus:ring-teal-300 transition-all duration-300 ease-in-out shadow-lg"
             >
                 {isLastModule ? 'Finalizar Curso' : 'Siguiente Módulo'}

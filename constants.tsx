@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { ModuleData } from './types';
 
@@ -21,34 +20,34 @@ export const courseModules: ModuleData[] = [
     summary: "Este módulo introduce los términos básicos como SIDS, SUID y BRUE. El término BRUE reemplazó al antiguo ALTE para ser más específico y reducir la ansiedad y los exámenes innecesarios en los bebés.",
     quiz: [
       {
-        questionText: "¿Qué término fue reemplazado por BRUE para ser más específico?",
-        options: ["SIDS", "ALTE", "SUID", "Asfixia"],
-        correctAnswerIndex: 1,
-        explanation: "BRUE (Evento Breve, Resuelto e Inexplicado) reemplazó a ALTE (evento de aparente amenaza a la vida) para proporcionar una definición más clara y útil."
-      },
-      {
-        questionText: "¿Qué significa SIDS (o SMSL en español)?",
-        options: ["Una enfermedad cardíaca", "Muerte súbita de un lactante sin causa explicable", "Cualquier muerte infantil", "Un problema respiratorio común"],
-        correctAnswerIndex: 1,
-        explanation: "SIDS es el Síndrome de Muerte Súbita del Lactante, definido como una muerte que no se puede explicar incluso después de una investigación exhaustiva."
-      },
-      {
-        questionText: "Para que un evento sea considerado un BRUE, debe...",
-        options: ["Durar más de 5 minutos", "Tener una causa clara como el reflujo", "Ser breve (generalmente < 1 min) y resolverse por sí solo", "Requerir siempre hospitalización"],
+        questionText: "Un lactante de 3 meses es traído a urgencias. Los padres reportan un episodio de 30 segundos de cianosis perioral y respiración irregular mientras estaba en su portabebé. Al llegar, el bebé está alerta, con signos vitales normales y examen físico sin hallazgos. ¿Cuál es el diagnóstico más preciso?",
+        options: ["ALTE, requiere ingreso para monitorización", "BRUE de bajo riesgo, considerar alta con seguimiento", "Un evento explicado por la posición, no es un BRUE", "SIDS inminente, requiere estudio completo"],
         correctAnswerIndex: 2,
-        explanation: "La definición de BRUE requiere que el evento sea breve, que el bebé vuelva a la normalidad por sí mismo y que no haya una explicación obvia tras el examen médico."
+        explanation: "Un evento con un desencadenante claro (en este caso, la posición en el portabebé que puede causar obstrucción posicional) no cumple los criterios de 'inexplicado' para un BRUE. El manejo se enfoca en la causa, no en el algoritmo de BRUE."
       },
       {
-        questionText: "¿Cuál de estos es un término 'paraguas' que incluye SIDS y otras muertes súbitas?",
-        options: ["BRUE", "ALTE", "SUID", "Apnea"],
-        correctAnswerIndex: 2,
-        explanation: "SUID (Muerte Súbita Inesperada del Lactante) es el término general que abarca todas las muertes súbitas en bebés, incluyendo SIDS, asfixia accidental, etc."
-      },
-      {
-        questionText: "Un bebé que tiene un BRUE, ¿está directamente relacionado con un mayor riesgo de SIDS?",
-        options: ["Sí, es la causa principal", "No, los estudios no han encontrado una relación causal", "Solo si el bebé es prematuro", "Sí, es una señal de advertencia directa"],
+        questionText: "En la investigación de un lactante fallecido súbitamente en su cuna, se encuentra que dormía boca abajo sobre un colchón blando con varias mantas. La autopsia no revela una causa anatómica clara. ¿Cómo se clasificaría esta muerte con mayor precisión?",
+        options: ["SIDS (SMSL), ya que no hay causa anatómica", "Muerte por asfixia accidental", "SUID, sin poder especificar entre SIDS o asfixia", "BRUE fatal"],
         correctAnswerIndex: 1,
-        explanation: "Una de las razones para crear el término BRUE fue aclarar que estos eventos no están directamente relacionados con el SIDS, a diferencia de lo que se pensaba con el ALTE."
+        explanation: "Aunque la autopsia no muestre una causa, la presencia de múltiples factores de riesgo para asfixia (posición prona, superficie blanda, ropa de cama suelta) hace que la asfixia accidental sea la causa más probable y específica, en lugar de SIDS, que es un diagnóstico de exclusión sin factores de riesgo externos claros."
+      },
+      {
+        questionText: "El cambio de terminología de ALTE a BRUE en 2016 por la AAP se basó principalmente en:",
+        options: ["El descubrimiento de un nuevo marcador genético.", "La necesidad de una definición más específica para estratificar el riesgo y guiar el manejo.", "La presión de las compañías de seguros para reducir las hospitalizaciones.", "Un aumento en la incidencia de eventos inexplicados."],
+        correctAnswerIndex: 1,
+        explanation: "La definición de ALTE era demasiado amplia y subjetiva ('alarmante para el observador'), lo que llevaba a una gran variabilidad en el manejo. BRUE se creó con criterios objetivos para estratificar mejor a los pacientes en bajo y alto riesgo, evitando así hospitalizaciones y estudios innecesarios en el grupo de bajo riesgo."
+      },
+      {
+        questionText: "¿Cuál de los siguientes escenarios describe correctamente una diferencia epidemiológica clave entre SIDS y BRUE?",
+        options: ["Ambos tienen un pico de incidencia a los 9 meses de edad.", "El SIDS está fuertemente asociado a eventos previos de BRUE.", "El pico de incidencia del SIDS es entre los 2-4 meses, mientras que los BRUE son más comunes en lactantes más jóvenes (<2 meses).", "Ambos son más comunes en lactantes alimentados con fórmula."],
+        correctAnswerIndex: 2,
+        explanation: "El SIDS tiene un pico de incidencia bien establecido entre los 2 y 4 meses. Los BRUE, aunque pueden ocurrir hasta el año, son más frecuentes en los primeros dos meses de vida. Crucialmente, los estudios no han demostrado que un BRUE sea un factor de riesgo para SIDS."
+      },
+      {
+        questionText: "Un lactante presenta un episodio de hipotonía y palidez que dura 20 segundos y se resuelve espontáneamente. El examen físico es normal. Para que este evento sea clasificado como BRUE, ¿qué condición es indispensable?",
+        options: ["Que los padres lo describan como 'potencialmente mortal'.", "Que el evento ocurra durante el sueño.", "Que no se identifique ninguna etiología subyacente tras una historia y examen físico adecuados.", "Que se realice una polisomnografía para descartar apnea central."],
+        correctAnswerIndex: 2,
+        explanation: "La 'U' en BRUE significa 'Unexplained' (Inexplicado). La esencia de la definición es que, después de una evaluación clínica apropiada, no se puede determinar una causa que explique el episodio. Si se encuentra una causa (ej. reflujo, convulsión), se diagnostica y maneja esa condición."
       },
     ]
   },
@@ -62,7 +61,7 @@ export const courseModules: ModuleData[] = [
         <p>Para que un médico considere un BRUE como de 'bajo riesgo', el bebé debe cumplir con TODOS estos requisitos:</p>
         <ul className="list-disc list-inside space-y-2 pl-4">
             <li>Tener más de <strong>60 días</strong> de vida.</li>
-            <li>Haber nacido a término (no muy prematuro).</li>
+            <li>Haber nacido a las ≥32 semanas de gestación y tener una edad postconcepcional de ≥45 semanas.</li>
             <li>El evento duró <strong>menos de 1 minuto</strong>.</li>
             <li>Es la <strong>primera vez</strong> que ocurre.</li>
             <li>No necesitó reanimación cardiopulmonar (RCP) por parte de un profesional médico.</li>
@@ -71,37 +70,37 @@ export const courseModules: ModuleData[] = [
         <p>Si un bebé cumple con todo esto, las guías recomiendan educar a los padres, ofrecerles entrenamiento en RCP y, quizás, un breve periodo de monitorización. No se recomiendan análisis de sangre, radiografías o estudios complejos de rutina.</p>
     </div>
     ),
-    summary: "Este módulo explica qué es un BRUE y cómo los médicos lo clasifican. Un BRUE de 'bajo riesgo' ocurre en bebés mayores de 60 días, dura menos de un minuto, es el primer episodio y no requiere RCP. Para estos casos, se prioriza la educación sobre las pruebas invasivas.",
+    summary: "Este módulo explica qué es un BRUE y cómo los médicos lo clasifican. Un BRUE de 'bajo riesgo' ocurre en bebés que cumplen criterios estrictos de edad, gestación, y características del evento. Para estos casos, se prioriza la educación sobre las pruebas invasivas.",
     quiz: [
       {
-        questionText: "¿Cuál es una característica clave para clasificar un BRUE como de bajo riesgo?",
-        options: ["El bebé tiene menos de 30 días", "El evento duró 5 minutos", "Es el primer episodio de este tipo", "El bebé nació prematuro"],
+        questionText: "Lactante de 70 días, nacido a las 38 semanas, presenta un primer episodio de cianosis de 45 segundos. No requirió RCP. El examen físico es normal. Según las guías de la AAP, ¿cuál es el manejo más apropiado?",
+        options: ["Ingreso hospitalario para polisomnografía y EEG.", "Realizar hemograma, electrolitos, PCR y hemocultivo de forma rutinaria.", "Considerar un ECG de 12 derivaciones y un breve periodo de observación con pulsioximetría.", "Dar de alta inmediatamente sin estudios adicionales."],
         correctAnswerIndex: 2,
-        explanation: "Que sea el primer y único evento es un criterio fundamental para considerar un BRUE como de bajo riesgo."
+        explanation: "Este paciente cumple todos los criterios de un BRUE de bajo riesgo. Las guías de la AAP desaconsejan pruebas de laboratorio o de imagen rutinarias. Sin embargo, recomiendan 'considerar' un ECG (por arritmias como QT largo) y pertussis, además de un breve periodo de monitorización para tranquilidad y observación."
       },
       {
-        questionText: "Un bebé debe ser mayor de _______ para ser considerado de bajo riesgo en un BRUE.",
-        options: ["15 días", "30 días", "45 días", "60 días"],
+        questionText: "Un lactante de 2 meses, nacido a las 34 semanas de gestación (edad postconcepcional actual de 42 semanas), es traído por un BRUE. ¿Por qué este paciente NO cumple los criterios de bajo riesgo?",
+        options: ["Por ser menor de 60 días.", "Porque el evento duró más de un minuto.", "Porque nació con <32 semanas de gestación.", "Porque su edad postconcepcional es <45 semanas."],
         correctAnswerIndex: 3,
-        explanation: "La edad es un factor importante. Los bebés mayores de 60 días se consideran de menor riesgo."
+        explanation: "Para ser de bajo riesgo, el lactante debe haber nacido a las ≥32 semanas Y tener una edad postconcepcional (o corregida) de ≥45 semanas. Aunque cumple el primer criterio, su edad postconcepcional es de solo 42 semanas, lo que lo clasifica como de mayor riesgo."
       },
       {
-        questionText: "¿Qué acción NO se recomienda de forma rutinaria para un bebé con un BRUE de bajo riesgo?",
-        options: ["Educar a los cuidadores", "Realizar análisis de sangre y radiografías", "Ofrecer entrenamiento de RCP", "Observar al bebé brevemente"],
+        questionText: "Durante la evaluación de un BRUE, ¿qué hallazgo en la historia clínica clasificaría inmediatamente al paciente como de alto riesgo, requiriendo una investigación más profunda?",
+        options: ["El bebé recibe lactancia materna exclusiva.", "El evento ocurrió mientras el bebé estaba despierto.", "Hay un hermano que tuvo un BRUE de bajo riesgo.", "Historia familiar de muerte súbita inexplicada en un familiar de primer grado."],
+        correctAnswerIndex: 3,
+        explanation: "Una historia familiar de muerte súbita (SIDS, arritmias hereditarias) es una 'bandera roja' importante que sitúa al paciente en la categoría de alto riesgo, ya que aumenta la sospecha de condiciones genéticas subyacentes."
+      },
+      {
+        questionText: "Un padre informa que realizó '2 insuflaciones boca a boca' a su bebé de 3 meses durante un episodio de palidez. El bebé se recuperó en 30 segundos. El padre no tiene formación médica. ¿Cómo impacta esta acción en la estratificación del riesgo del BRUE?",
+        options: ["Se considera RCP por un profesional, es de alto riesgo.", "Es irrelevante si el evento duró menos de un minuto.", "No se considera RCP por un 'profesional médico', por lo que no excluye por sí solo el bajo riesgo.", "Indica que el evento fue severo y requiere ingreso inmediato."],
+        correctAnswerIndex: 2,
+        explanation: "Las guías de la AAP especifican que la necesidad de RCP debe ser 'por un profesional médico entrenado'. Las maniobras de reanimación realizadas por un cuidador sin formación no clasifican automáticamente el evento como de alto riesgo, aunque la descripción detallada del evento sigue siendo crucial."
+      },
+      {
+        questionText: "En el manejo de un lactante que cumple los criterios de BRUE de bajo riesgo, la decisión de dar el alta debe incluir una discusión compartida con los padres. ¿Cuál es el componente más importante de esta conversación?",
+        options: ["Prescribir un monitor de apnea domiciliario para reducir el riesgo de SIDS.", "Enfatizar que el riesgo de un evento adverso grave es extremadamente bajo (<1%).", "Advertir que la recurrencia es muy probable y deben volver a urgencias.", "Recomendar cambiar la fórmula por una hipoalergénica."],
         correctAnswerIndex: 1,
-        explanation: "Las guías de la AAP desaconsejan las pruebas exhaustivas y rutinarias (sangre, radiografías, etc.) para los BRUE de bajo riesgo, ya que rara vez revelan un problema."
-      },
-      {
-        questionText: "¿Qué situación clasificaría un BRUE como de 'alto riesgo'?",
-        options: ["El evento duró 20 segundos", "El bebé tiene 4 meses", "Es el segundo evento que ha tenido el bebé", "La madre se asustó mucho"],
-        correctAnswerIndex: 2,
-        explanation: "Un evento recurrente (que no es el primero) automáticamente saca al bebé de la categoría de bajo riesgo y requiere una investigación más a fondo."
-      },
-      {
-        questionText: "Si un evento tiene una causa obvia (ej: el bebé se atragantó con leche), ¿se considera un BRUE?",
-        options: ["Sí, siempre", "Solo si el bebé se puso azul", "No, por definición un BRUE es 'inexplicado'", "Sí, pero de bajo riesgo"],
-        correctAnswerIndex: 2,
-        explanation: "La 'U' en BRUE significa 'Unexplained' (Inexplicado). Si se encuentra una causa, el evento se diagnostica y trata según esa causa, no como un BRUE."
+        explanation: "La toma de decisiones compartida es clave. Es fundamental educar a los padres sobre la naturaleza benigna del BRUE de bajo riesgo y comunicar que el riesgo de un resultado adverso grave posterior es muy bajo. Esto ayuda a aliviar la ansiedad y a tomar una decisión informada sobre el alta segura."
       },
     ]
   },
@@ -129,34 +128,34 @@ export const courseModules: ModuleData[] = [
     summary: "Este módulo detalla las prácticas esenciales para un sueño seguro que reducen el riesgo de SIDS. La regla principal es 'ABC': el bebé debe dormir Solo (Alone), Boca arriba (Back), y en una Cuna segura (Crib). Otras medidas incluyen compartir la habitación (no la cama), amamantar y usar chupete.",
     quiz: [
       {
-        questionText: "¿Cuál es la posición más segura para que duerma un bebé?",
-        options: ["Boca abajo", "De lado", "Boca arriba", "En un columpio"],
+        questionText: "Unos padres te consultan preocupados porque su bebé de 5 meses ha aprendido a girar de boca arriba a boca abajo, pero no al revés. ¿Cuál es la recomendación correcta según la AAP?",
+        options: ["Deben usar posicionadores para evitar que gire.", "Deben despertarse cada hora para volver a ponerlo boca arriba.", "Pueden dejarlo en la posición que adopte, siempre que la cuna esté despejada y lo hayan acostado inicialmente boca arriba.", "El bebé debe dormir en un arnés especial hasta que aprenda a girar en ambas direcciones."],
         correctAnswerIndex: 2,
-        explanation: "Poner al bebé a dormir boca arriba (supino) para cada sueño es la recomendación más importante y efectiva para reducir el riesgo de SIDS."
+        explanation: "La AAP indica que una vez que un bebé puede girar consistentemente de supino a prono, puede permanecer en esa posición si él mismo la adopta. La clave es que siempre se le acueste inicialmente boca arriba y que el entorno de sueño esté libre de objetos blandos."
       },
       {
-        questionText: "¿Qué objetos deben estar en la cuna del bebé mientras duerme?",
-        options: ["Una manta suave y un peluche", "Una almohada y protectores de cuna", "Nada más que el bebé con una sábana ajustable", "Un posicionador para mantenerlo de lado"],
-        correctAnswerIndex: 2,
-        explanation: "La cuna debe estar completamente despejada para reducir los riesgos de asfixia y estrangulamiento. Solo el bebé sobre un colchón firme con una sábana bien ajustada."
-      },
-      {
-        questionText: "¿Qué significa 'compartir habitación pero no cama'?",
-        options: ["El bebé duerme en la cama de los padres con una barrera", "El bebé duerme en su propia cuna o moisés en la misma habitación que los padres", "Los padres se turnan para dormir en la habitación del bebé", "El bebé duerme en una cuna pegada a la cama de los padres (side-sleeper)"],
+        questionText: "El 'modelo de triple riesgo' del SIDS postula que la interacción de tres factores conduce al evento. ¿Cuál de las siguientes opciones describe mejor cómo las prácticas de sueño seguro mitigan este riesgo?",
+        options: ["Modifican la vulnerabilidad intrínseca del lactante, como una disfunción del tronco encefálico.", "Evitan los estresores exógenos, como la obstrucción de la vía aérea por dormir boca abajo o con ropa de cama blanda.", "Aceleran el paso por el período de desarrollo crítico (2-4 meses).", "Alteran la respuesta de despertar del bebé para que sea más sensible."],
         correctAnswerIndex: 1,
-        explanation: "Esta práctica reduce el riesgo de SIDS hasta en un 50%. Permite supervisar al bebé de cerca mientras mantiene su propio espacio seguro para dormir."
+        explanation: "El modelo incluye: 1) un lactante vulnerable, 2) un período de desarrollo crítico y 3) un estresor exógeno. No podemos cambiar los dos primeros factores, pero las recomendaciones de sueño seguro (dormir boca arriba, cuna vacía) están diseñadas específicamente para eliminar los estresores externos que pueden desencadenar un evento fatal en un bebé vulnerable."
       },
       {
-        questionText: "¿Cuál de las siguientes acciones puede ayudar a reducir el riesgo de SIDS?",
-        options: ["Sobreabrigar al bebé para que no pase frío", "Darle al bebé un poco de cereal en el biberón para que duerma más", "Ofrecer un chupete para las siestas y la noche", "Usar un monitor de apnea en casa"],
-        correctAnswerIndex: 2,
-        explanation: "Aunque el mecanismo no se comprende del todo, los estudios muestran consistentemente que el uso del chupete se asocia con un riesgo reducido de SIDS."
-      },
-      {
-        questionText: "Según la regla 'ABC del Sueño Seguro', la 'A' significa:",
-        options: ["Acostado", "Atento", "Arropado", "Alone (Solo)"],
+        questionText: "Unos padres te informan que practican el colecho (bed-sharing) con su bebé de 2 meses. El padre es fumador (fuma fuera de casa) y la madre tomó una copa de vino. ¿Cuál es el factor de riesgo MÁS ALTO para SIDS en esta situación?",
+        options: ["El colecho en sí mismo.", "El tabaquismo paterno.", "El consumo de alcohol materno.", "La combinación de colecho con tabaquismo parental o consumo de alcohol."],
         correctAnswerIndex: 3,
-        explanation: "'A' es por 'Alone' (Solo), lo que significa que el bebé debe dormir en su propio espacio sin compartir la superficie con nadie."
+        explanation: "Si bien el colecho, el tabaquismo y el alcohol son factores de riesgo independientes, la combinación de colecho con el consumo de alcohol o el tabaquismo de los padres aumenta el riesgo de SIDS de forma multiplicativa (hasta 10-15 veces o más), creando una situación de peligro extremo."
+      },
+      {
+        questionText: "Al aconsejar sobre el uso del chupete para reducir el riesgo de SIDS, ¿qué recomendación es fundamental para la seguridad?",
+        options: ["Se debe volver a colocar el chupete en la boca del bebé cada vez que se caiga durante la noche.", "El chupete no debe estar sujeto a la ropa del bebé ni colgado alrededor de su cuello.", "Se debe untar el chupete con miel para fomentar su aceptación en bebés amamantados.", "Solo se deben usar chupetes de una marca específica aprobada por la AAP."],
+        correctAnswerIndex: 1,
+        explanation: "La seguridad es primordial. Las cuerdas, cintas o cadenas para sujetar el chupete representan un grave riesgo de estrangulamiento y deben evitarse siempre. Es la recomendación de seguridad más importante asociada al uso del chupete."
+      },
+      {
+        questionText: "Respecto a los productos comerciales para el sueño infantil (nidos, cojines posicionadores, hamacas inclinadas), ¿cuál es la postura de la AAP?",
+        options: ["Los recomienda si tienen certificación de seguridad del fabricante.", "Son seguros si se usan bajo supervisión directa de los padres.", "No se recomiendan para el sueño, ya que no cumplen con las normas de seguridad de las cunas y aumentan el riesgo de asfixia.", "Son una alternativa segura a la cuna para bebés con reflujo."],
+        correctAnswerIndex: 2,
+        explanation: "La AAP desaconseja firmemente el uso de cualquier producto que no sea una cuna, moisés o corral que cumpla con los estándares de seguridad federales. Las superficies blandas e inclinadas aumentan el riesgo de que el bebé ruede a una posición que obstruya su vía aérea o quede atrapado."
       },
     ]
   },
